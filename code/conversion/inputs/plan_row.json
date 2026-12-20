@@ -1,0 +1,18 @@
+{
+ "id": "figshare_29979529",
+ "cid": "figshare:29979529",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "0.66",
+ "participants": "22",
+ "format": "nirs; nirx; snirf",
+ "device": "NIRx",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.17",
+ "n_files": "167",
+ "bids_compliant": "no",
+ "local_path": "<workspace>",
+ "title": "Both Knees fNIRS MI dataset"
+}

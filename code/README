@@ -1,0 +1,3 @@
+# Conversion & Processing Code
+
+Reproducible BIDS-NIRS SNIRF conversion configuration and scripts (`code/conversion/`, `code/processing/`, `code/qc/`). Upstream raw archives are cited via `SourceDatasets` in `dataset_description.json`.

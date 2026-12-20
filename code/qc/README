@@ -1,0 +1,3 @@
+# Quality-Control Metadata
+
+Machine-readable channel, recording, and unit summary tables generated during BIDS-NIRS conversion (`channels.json`, `recordings.tsv`, `units.json`).

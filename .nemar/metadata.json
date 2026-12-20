@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "title": "Both Knees fNIRS MI dataset",
+  "description": "This dataset contains continuous-wave fNIRS recordings of motor imagery of bilateral knee tasks from 12 participants, recorded with a NIRx NIRSport2 system. It is the bilateral knee subset of a 22-participant multi-joint cohort (21 healthy adults and 1 participant with a right above-knee amputation). The data are converted to BIDS-NIRS (SNIRF) with montage and quality-control derivatives, and support research on lower-limb brain-computer interfaces and rehabilitation robotics.",
+  "methods_description": "Recordings were acquired on a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors, giving 20 source-detector pairs at 760 and 850 nm (40 continuous-wave amplitude channels per recording). Participants performed a bilateral knee motor imagery task. The data were converted to BIDS-NIRS (SNIRF 1.1), and quality control was run with NeuralReport.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "authors": {
+    "Gilani, Hammad": {
+      "orcid": "0000-0002-2036-9601"
+    },
+    "Khan, Haroon": {},
+    "Minhas, Hamza Shabbir": {
+      "orcid": "0000-0001-9528-8163"
+    },
+    "Naseer, Noman": {},
+    "Mirtaheri, Peyman": {}
+  },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "knee"
+    },
+    {
+      "term": "lower limb"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.29979529.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/frobt.2025.1695169",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000778",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000778",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "177 MB (171 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt",
+    ".yml"
+  ],
+  "source_hash": "3465efc556f3f0ca81c6593e859d130849bfc14758df6f3025c9ae3ec70dcaae"
+}
