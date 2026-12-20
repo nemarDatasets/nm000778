@@ -1,3 +1,6 @@
+1.0.19	2026-12-20
+	- Cleaned the GeneratedBy converter name and aligned the README sampling-rate wording with CI evidence.
+
 1.0.18	2026-12-20
 	- Scrubbed worker and workspace identifiers from all code files and normalized path placeholders.
 	- Verified the complete repository inventory, recording counts, sampling rates, metadata identity, and official NEMAR license.
