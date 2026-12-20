@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Knees fNIRS MI dataset",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 12 participants performing bilateral knee motor imagery. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm). The recordings are the bilateral knee subset of a 22-participant multi-joint lower-limb motor imagery cohort, which includes one participant with a right above-knee amputation. Derivatives include a montage and a NeuralReport quality-control summary.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at 10.1725 Hz using 8 sources and 8 detectors. This gave 20 source-detector pairs at 760 and 850 nm, or 40 channels per SNIRF file. Participants performed a bilateral knee motor imagery task. The recordings were converted to BIDS-NIRS (SNIRF 1.1) with measurement dates coarsened to January 1 of the recording year.",
+  "description": "A BIDS-NIRS conversion of an open-access continuous-wave fNIRS dataset of motor imagery of lower-limb knee tasks. It contains recordings from 12 subjects acquired with a NIRx NIRSport2 (8 sources, 8 detectors, 40 channels, 760 and 850 nm, about 10.17 Hz). The release includes an fNIRS montage derivative and a NeuralReport quality-control summary.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 using 8 sources and 8 detectors (20 source-detector pairs, 40 channels) at wavelengths of 760 nm and 850 nm, with a sampling rate of 10.1725 Hz. Participants performed a motor imagery task. Data are stored as SNIRF 1.1 files organized according to BIDS 1.10.0.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,16 +25,18 @@
       "term": "motor imagery"
     },
     {
-      "term": "knee"
+      "term": "lower limb"
     },
     {
-      "term": "lower limb"
+      "term": "knee"
     },
     {
       "term": "brain-computer interface"
     },
     {
-      "term": "amputation"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -78,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "99df90be0688a9b2c5c5e19808cf5f4266d0650816f04cd72e96b0fb300ec213"
+  "source_hash": "b21e69a045395e36eaca6d305842bc8e1b63ff95ddc6c846b91de109d22456b5"
 }
