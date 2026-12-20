@@ -13,6 +13,6 @@
  "size_gb": "0.17",
  "n_files": "167",
  "bids_compliant": "no",
- "local_path": "<workspace>",
+ "local_path": "<PATH_TO_DATA>",
  "title": "Both Knees fNIRS MI dataset"
 }

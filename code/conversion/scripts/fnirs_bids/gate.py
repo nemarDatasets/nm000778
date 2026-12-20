@@ -14,7 +14,7 @@ from collections import Counter
 
 from .privacy import scan_tree
 
-VALIDATOR = '<workspace>'
+VALIDATOR = '<PATH_TO_DATA>'
 
 
 def run_validator(tree, exe, out_json):
