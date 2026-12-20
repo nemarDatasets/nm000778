@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Knees fNIRS MI dataset",
-  "description": "This dataset contains continuous-wave fNIRS recordings of motor imagery of bilateral knee movements from 12 participants, acquired with a NIRx NIRSport2 system. It is the bilateral knee subset of a 22-participant multi-joint lower-limb cohort (21 healthy adults and 1 participant with a right above-knee amputation). The data are provided in BIDS-NIRS format (SNIRF) with a montage derivative and a quality-control summary.",
-  "methods_description": "Recordings were acquired on a NIRx NIRSport2 system at 10.1725 Hz with 8 sources and 8 detectors. This gives 20 source-detector pairs at 760 and 850 nm, or 40 continuous-wave amplitude channels per recording. Participants performed a bilateral knee motor imagery task.",
+  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 12 participants performing bilateral knee motor imagery. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm). The recordings are the bilateral knee subset of a 22-participant multi-joint lower-limb motor imagery cohort, which includes one participant with a right above-knee amputation. Derivatives include a montage and a NeuralReport quality-control summary.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at 10.1725 Hz using 8 sources and 8 detectors. This gave 20 source-detector pairs at 760 and 850 nm, or 40 channels per SNIRF file. Participants performed a bilateral knee motor imagery task. The recordings were converted to BIDS-NIRS (SNIRF 1.1) with measurement dates coarsened to January 1 of the recording year.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -78,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c1e4cfbdb0cc4c7cf0f863de34895a445d05b2e35212c3d5b4931a3d97dced38"
+  "source_hash": "99df90be0688a9b2c5c5e19808cf5f4266d0650816f04cd72e96b0fb300ec213"
 }
