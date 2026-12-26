@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T17:23:47+00:00",
+  "generated_at": "2026-12-26T17:40:48+00:00",
   "dataset_id": "nm000778",
   "dataset_title": "Both Knees fNIRS MI dataset",
   "modality": "fnirs",
@@ -206,7 +206,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261226T172300Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261226T173834Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "fb80ce6ac604afb4",
+      "cache_root": "2923bfd0168d865c",
       "complete": true
     },
-    "generated_at": "2026-12-26T17:23:00+00:00",
-    "invocation_id": "a401964578ca41d89e297132351f5e02",
+    "generated_at": "2026-12-26T17:38:34+00:00",
+    "invocation_id": "57919643832d4623ab761313d6aa5e66",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0002802610397338867,
-        "overview": 0.0008414089679718018,
-        "data_volume": 0.0017767846584320068,
-        "study_overview": 0.5598285496234894,
-        "sensor3d": 0.0004069805145263672,
-        "events": 0.010432735085487366,
-        "evoked": 6.4820051193237305e-06,
-        "decoding": 3.3229589462280273e-06,
-        "drop_grid": 5.4389238357543945e-06,
-        "encoding": 4.9173831939697266e-06,
-        "connectivity": 4.157423973083496e-06,
-        "config": 0.009748026728630066,
-        "runtime": 0.00023153424263000488
+        "verdict": 0.0003924071788787842,
+        "overview": 0.001047581434249878,
+        "data_volume": 0.0022869259119033813,
+        "study_overview": 12.421116530895233,
+        "sensor3d": 0.00061759352684021,
+        "events": 0.013956189155578613,
+        "evoked": 1.7076730728149414e-05,
+        "decoding": 5.647540092468262e-06,
+        "drop_grid": 6.496906280517578e-06,
+        "encoding": 5.945563316345215e-06,
+        "connectivity": 5.498528480529785e-06,
+        "config": 0.2739957422018051,
+        "runtime": 0.0003376901149749756
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-26T17:23:00+00:00",
+      "recorded_at": "2026-12-26T17:38:34+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "auto",
         "analysis": "fc8fb4dca69ab045637754c48f7991ed0c531f1d47f40843681b5c92c72b42e8"
       },
-      "total_s": 20.99860443174839,
-      "accounted_s": 20.26951688528061,
-      "overhead_s": 0.7290875464677811,
+      "total_s": 67.88038815557957,
+      "accounted_s": 60.379438400268555,
+      "overhead_s": 7.500949755311012,
       "phases": {
-        "events loading (Study.run)": 14.46113033592701,
-        "events url map": 0.03470556437969208,
-        "figures build": 0.0034705698490142822,
-        "verdict": 0.0006372034549713135,
-        "report + figures": 5.769573211669922
+        "events loading (Study.run)": 3.7741744220256805,
+        "events url map": 0.01292891800403595,
+        "figures build": 0.0029512643814086914,
+        "verdict": 0.00048723816871643066,
+        "report + figures": 56.58889655768871
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T172300Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T173834Z_validation.single.html"
   },
   "failures": []
 }
