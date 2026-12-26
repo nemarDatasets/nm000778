@@ -4,7 +4,7 @@
 
 BIDS-NIRS (BIDS 1.10.0, raw SNIRF 1.1) dataset from exactly 12 subjects, with no sessions, and exactly 12 continuous-wave fNIRS recordings for task-motorimagery. Each recording has exactly 40 channels and a sampling rate of 10.17 Hz (10.1725 Hz in sidecars). The source deposit is Figshare 10.6084/m9.figshare.29979529.v1 (Version 1), licensed CC-BY-4.0.
 
-The recordings were acquired with a NIRx NIRSport2 using 8 sources, 8 detectors, 20 source-detector pairs, and wavelengths 760 nm and 850 nm. Measurement dates in the SNIRF files are coarsened to January 1 of the recording year. The repository also contains the fNIRS montage derivative and a four-file NeuralReport quality-control summary under `derivatives/neuralreport/`.
+The recordings were acquired with a NIRx NIRSport2 using 8 sources, 8 detectors, 20 source-detector pairs, and wavelengths 760 nm and 850 nm. All 12 SNIRF files were rebuilt in HDF5 write mode with fixed placeholder measurement metadata (MeasurementDate = 1985-01-01, MeasurementTime = 00:00:00) and BIDS SubjectID labels (sub-<label>); no original recording dates or times are retained. The repository also contains the fNIRS montage derivative and a four-file NeuralReport quality-control summary under `derivatives/neuralreport/`.
 
 ## Recording inventory
 
