@@ -8,7 +8,7 @@ The recordings were acquired with a NIRx NIRSport2 using 8 sources, 8 detectors,
 
 ## Recording inventory
 
-There are exactly 12 subjects (`sub-01, sub-03, sub-07, sub-08, sub-10, sub-11, sub-15, sub-16, sub-17, sub-18, sub-19, sub-21`), no sessions, and exactly 12 recordings. While the associated publication describes a larger 22-participant study (related NEMAR dataset `nm000678`), this Figshare release (`10.6084/m9.figshare.29979529.v1`) contains only these 12 participant labels.
+There are exactly 12 subjects (`sub-01, sub-03, sub-07, sub-08, sub-10, sub-11, sub-15, sub-16, sub-17, sub-18, sub-19, sub-21`), no sessions, and exactly 12 recordings. While the associated publication describes a larger 22-participant study (the remaining participant labels are distributed separately), this Figshare release (`10.6084/m9.figshare.29979529.v1`) contains only these 12 participant labels.
 
 All recordings use task `motorimagery`; each has 40 channel rows and a 10.1725 Hz sidecar sampling rate. Eleven of the 12 recordings have `*_events.tsv` files totaling 162 events (numeric `trial_type` trigger codes preserved from the source SNIRF stim groups: `0` = 96 occurrences [8 in sub-01/07/11, 9 in sub-03/08/10/15/16/17/18/19], `1` = 33 [3 per run], `2` = 33 [3 per run]; see `task-motorimagery_events.json`). `sub-21` has no `*_events.tsv` file because no stimulus markers were present in the source recording (it is retained as deposited).
 
