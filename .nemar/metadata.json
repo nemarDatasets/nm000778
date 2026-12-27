@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Knees fNIRS MI dataset",
-  "description": "A continuous-wave fNIRS dataset of motor imagery tasks involving the knee joints, recorded from 12 participants with a NIRx NIRSport2 system. This BIDS-NIRS release is a subset of a larger 22-participant study on lower-limb motor imagery. It includes SNIRF recordings, event markers, a montage derivative and NeuralReport quality-control summaries.",
-  "methods_description": "Data were acquired with a NIRx NIRSport2 using 8 sources and 8 detectors forming 20 source-detector pairs (40 channels) at wavelengths of 760 and 850 nm. The sampling rate was approximately 10.17 Hz. Recordings were converted to BIDS-NIRS with raw SNIRF 1.1 files and placeholder measurement dates.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of motor imagery tasks involving lower-limb knee joint movements, recorded from 12 participants with a NIRx NIRSport2 system. Each recording has 40 channels (20 source-detector pairs; 760 and 850 nm wavelengths) sampled at about 10.17 Hz. The data are organized in BIDS-NIRS format with SNIRF files, a montage derivative, and quality-control reports.",
+  "methods_description": "Continuous-wave fNIRS was acquired with a NIRx NIRSport2 using 8 sources and 8 detectors forming 20 source-detector pairs at wavelengths of 760 nm and 850 nm, sampled at 10.1725 Hz. Participants performed a motor imagery task, with stimulus triggers stored as numeric codes. Recordings were converted to BIDS-NIRS (SNIRF 1.1) with anonymized measurement dates.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "motor imagery"
     },
     {
-      "term": "knee"
+      "term": "lower limb"
     },
     {
-      "term": "lower limb"
+      "term": "knee"
     },
     {
       "term": "brain-computer interface"
@@ -80,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "866b04a221fdc0c376b99f2fd8e3bebc2b537998155f942182b47d1711a4abeb"
+  "source_hash": "2131abceeed426b628b5c3c5701f1f267254b75efae80090cb1635ae269c6307"
 }
