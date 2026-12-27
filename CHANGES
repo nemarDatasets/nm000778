@@ -1,3 +1,8 @@
+1.0.20	2026-12-27
+	- Named both ethics approval numbers from the paper. AU/EA/2023/02/008 had been removed after a NEMAR review wrongly said that it could not be found; it stands in the paper's ethics statement.
+	- README: stated that sub-21 lacks the motion channels and that the source does not explain the event codes 0, 1 and 2.
+	- Earlier edits of 2026-12-26 and 2026-12-27, not listed before: rebuilt the 12 SNIRF files with placeholder dates and times and BIDS subject labels, refreshed NeuralReport, and documented in the README why there are 12 of 22 participants, why sub-21 has no events, and how often each event code occurs.
+
 1.0.19	2026-12-20
 	- Cleaned the GeneratedBy converter name and aligned the README sampling-rate wording with CI evidence.
 

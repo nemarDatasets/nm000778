@@ -10,7 +10,7 @@ The recordings were acquired with a NIRx NIRSport2 using 8 sources, 8 detectors,
 
 There are exactly 12 subjects (`sub-01, sub-03, sub-07, sub-08, sub-10, sub-11, sub-15, sub-16, sub-17, sub-18, sub-19, sub-21`), no sessions, and exactly 12 recordings. While the associated publication describes a larger 22-participant study (the remaining participant labels are distributed separately), this Figshare release (`10.6084/m9.figshare.29979529.v1`) contains only these 12 participant labels.
 
-All recordings use task `motorimagery`; each has 40 channel rows and a 10.1725 Hz sidecar sampling rate. Eleven of the 12 recordings have `*_events.tsv` files totaling 162 events (numeric `trial_type` trigger codes preserved from the source SNIRF stim groups: `0` = 96 occurrences [8 in sub-01/07/11, 9 in sub-03/08/10/15/16/17/18/19], `1` = 33 [3 per run], `2` = 33 [3 per run]; see `task-motorimagery_events.json`). `sub-21` has no `*_events.tsv` file because no stimulus markers were present in the source recording (it is retained as deposited).
+All recordings use task `motorimagery`; each has 40 channel rows and a 10.1725 Hz sidecar sampling rate. Eleven of the 12 recordings have `*_events.tsv` files totaling 162 events (numeric `trial_type` trigger codes preserved from the source SNIRF stim groups: `0` = 96 occurrences [8 in sub-01/07/11, 9 in sub-03/08/10/15/16/17/18/19], `1` = 33 [3 per run], `2` = 33 [3 per run]; see `task-motorimagery_events.json`). `sub-21` has no `*_events.tsv` file because no stimulus markers were present in the source recording (it is retained as deposited). It also lacks the six motion channels (`aux`: three accelerometer and three gyroscope axes) that the other 11 SNIRF files contain. The source files do not explain what the trigger codes `0`, `1` and `2` stand for, so this copy gives them no meaning.
 
 | Subject | Recording | Channels | Sampling rate (Hz) |
 | --- | --- | ---: | ---: |
@@ -37,7 +37,7 @@ The associated publication is Khan, H., Minhas, H. S., Naseer, N., Nazeer, H., &
 
 The repository license is CC-BY-4.0, matching `dataset_description.json` and the official text in `LICENSE`.
 
-Ethical approval recorded in `dataset_description.json` was granted by the Ethical Committee at Air University under Approval No. AU/EA/2021/03/003.
+Ethical approval was granted by the Ethical Committee at Air University. The [associated paper](https://doi.org/10.3389/frobt.2025.1695169) gives two approval numbers: AU/EA/2021/03/003 in the participants section and AU/EA/2023/02/008 in the ethics statement. It also reports written informed consent of all participants. Both numbers are recorded in `dataset_description.json`.
 
 ## Directory layout
 
