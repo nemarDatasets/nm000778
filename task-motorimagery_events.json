@@ -8,7 +8,12 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "0": "Numeric stimulus/trigger code 0 preserved from the source SNIRF stim group (96 occurrences across 11 runs with event tables: 8 in sub-01/07/11, 9 in sub-03/08/10/15/16/17/18/19).",
+      "1": "Numeric stimulus/trigger code 1 preserved from the source SNIRF stim group (33 occurrences across 11 runs with event tables; 3 per run).",
+      "2": "Numeric stimulus/trigger code 2 preserved from the source SNIRF stim group (33 occurrences across 11 runs with event tables; 3 per run)."
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
